@@ -1,0 +1,19 @@
+{
+  "name": "Nithi - Personal & Company Finance",
+  "short_name": "Nithi",
+  "description": "Simple mobile ledger for Income, Expense, Loan EMI, Insurance & Savings.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F4",
+  "theme_color": "#0E6245",
+  "icons": [
+    {
+      "src": "./icons/icon.svg?v=4",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "nithi-app",
+  "version": "1.0.0",
+  "description": "Nithi - Simple Personal & Company Finance Mobile PWA (Income, Expense, Loans/EMI, Insurance & Savings)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
