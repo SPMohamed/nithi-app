@@ -14,6 +14,10 @@ Simple, mobile-first Personal & Company Finance Tracker (PWA) — **Developed by
 - **Playful Emoji Feedback** — Animated emoji reactions when adding income, expenses, loans, savings, or insurance payments.
 - **Offline-ready PWA** — Installable on Android/iOS via *Add to Home Screen*.
 
+## Live Links (after enabling GitHub Pages)
+- **App URL:** `https://spmohamed.github.io/nithi-app/`
+- **Privacy Policy:** `https://spmohamed.github.io/nithi-app/privacy.html`
+
 ## Run Locally
 Requires Node.js 18+.
 

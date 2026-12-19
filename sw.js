@@ -1,10 +1,14 @@
-const CACHE_NAME = 'nithi-cache-v6';
+const CACHE_NAME = 'nithi-cache-v7';
 const ASSETS = [
   './',
   './index.html',
+  './privacy.html',
   './styles.css',
   './manifest.webmanifest',
   './icons/icon.svg',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-512-maskable.png',
   './js/i18n.js',
   './js/crypto.js',
   './js/utils.js',

@@ -467,6 +467,16 @@ export function renderMoreView(container, ctx) {
           </div>
           ${icon('chevronRight')}
         </button>
+        <a class="settings-row" href="./privacy.html" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+          <div class="settings-row-left">
+            <span class="card-icon tone-primary">${icon('shield')}</span>
+            <div>
+              <div class="settings-row-title">Privacy Policy</div>
+              <div class="settings-row-sub">How Nithi protects your local data</div>
+            </div>
+          </div>
+          ${icon('chevronRight')}
+        </a>
         <button class="settings-row" id="logout-btn">
           <div class="settings-row-left">
             <span class="card-icon tone-expense">${icon('logout')}</span>
