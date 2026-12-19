@@ -98,7 +98,7 @@ export function createDemoData() {
         frequency: 'Yearly',
         startDate: addPeriod(today, 'Yearly', -1),
         nextDueDate: daysFromToday(26),
-        nominee: 'Karthik R.',
+        nominee: 'Jaz',
         status: 'active',
         notes: 'Covers self, spouse & parents',
         payments: [

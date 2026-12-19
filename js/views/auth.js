@@ -3,6 +3,7 @@ import {
   createAccount,
   loginAccount,
   findAccountByUsername,
+  updateAccountProfile,
   resetPasswordWithRecoveryKey,
   resetPasswordWithSecurityAnswer
 } from '../store.js';
@@ -222,7 +223,7 @@ export function renderAuthView(container, { onSuccess }) {
         ` : ''}
 
         <button type="button" class="btn btn-soft btn-block" id="demo-btn">
-          Try Demo Account (Karthik — Personal Sample Data)
+          Try Demo Account (Jaz — Personal Sample Data)
         </button>
 
         <div class="small text-muted" style="text-align:center;">
@@ -383,13 +384,16 @@ export function renderAuthView(container, { onSuccess }) {
       try {
         const existing = findAccountByUsername('demo');
         if (existing) {
-          const acc = await loginAccount('demo', 'demo123');
+          let acc = await loginAccount('demo', 'demo123');
+          if (acc.displayName === 'Karthik Demo') {
+            acc = updateAccountProfile(acc.id, { displayName: 'Jaz Demo' });
+          }
           toast('Opened Demo Account (demo / demo123)', 'success');
           onSuccess(acc);
           return;
         }
         const { account } = await createAccount({
-          displayName: 'Karthik Demo',
+          displayName: 'Jaz Demo',
           username: 'demo',
           password: 'demo123',
           accountType: 'personal',
